@@ -15,7 +15,7 @@ This repository contains eighteen Python N-day reproductions performed with **YA
 | [CVE-2026-62240](reports/CVE-2026-62240.md) | `crewAIInc/crewAI` | 62,443 | `b6fbe07` | `5d4851e` | 1 → 0 |
 | [CVE-2025-29783](reports/CVE-2025-29783.md) | `vllm-project/vllm` | 99,974 | `c2bd219` | `288ca11` | 1 → 0 |
 | [CVE-2024-34359](reports/CVE-2024-34359.md) | `abetlen/llama-cpp-python` | 10,728 | `5ab40e6` | `b454f40` | 1 → 0 |
-| [CVE-2024-5751](reports/CVE-2024-5751.md) | `berriai/litellm` | 66,486 | `2b9e953` | `fcea4c2` | 1 → 0 |
+| [CVE-2024-5751](reports/CVE-2024-5751.md) | `BerriAI/litellm` | 66,486 | `2b9e953` | `fcea4c2` | 1 → 0 |
 | [CVE-2024-23346](reports/CVE-2024-23346.md) | `materialsproject/pymatgen` | 2,046 | `12ab947` | `c231cbd` | 1 → 0 |
 | [CVE-2024-23730](reports/CVE-2024-23730.md) | `run-llama/llama-hub` | 3,445 | `2247b1b` | `c01416e` | 1 → 0 |
 | [CVE-2023-34540](reports/CVE-2023-34540.md) | `langchain-ai/langchain` | 151,412 | `61938a0` | `a2f191a` | 1 → 0 |
@@ -41,11 +41,11 @@ For each CVE, the report provides:
 3. A `rule_config.json` that scopes the YASA entry point and models the attacker-controlled input as a taint source.
 4. The complete YASA terminal log, SARIF output for the positive run, and the zero-result summary for the fixed run.
 
-Each report specifies the exact entry point, taint source, sink, and rule configuration used. `CVE-2026-115324` adds the Databricks Statement Execution API sink (`statement_execution.execute_statement`); the proposed rule and regression tests are in [YASA-Engine PR #495](https://github.com/antgroup/YASA-Engine/pull/495). The five 2026 cases and the ten reports added on 2027-01-01 define focused rules for their disclosed attack surfaces. All rule files, logs, snapshots, and comparisons are preserved under `evidence/`.
+Each report specifies the exact entry point, taint source, sink, and rule configuration used. `CVE-2026-115324` adds the Databricks Statement Execution API sink (`statement_execution.execute_statement`); the proposed rule and regression tests are in [YASA-Engine PR #495](https://github.com/antgroup/YASA-Engine/pull/495). The five newer cases and the ten reports added on 2027-01-01 define focused rules for their disclosed attack surfaces. All rule files, logs, snapshots, and comparisons are preserved under `evidence/`.
 
 The earlier three claims, the five newer claims, and the ten reports added on 2027-01-01 were posted in YASA Issue #57 in [this comment](https://github.com/antgroup/YASA-Engine/issues/57#issuecomment-8223792089), [this comment](https://github.com/antgroup/YASA-Engine/issues/57#issuecomment-8253946707), and the January 1 claim recorded below, respectively. This repository is the public report archive for those claims.
 
-January 1 claim: pending submission.
+January 1 claim: [Issue #57 comment](https://github.com/antgroup/YASA-Engine/issues/57#issuecomment-8271537902).
 
 ## Verification captures
 
