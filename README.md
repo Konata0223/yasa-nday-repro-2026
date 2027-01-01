@@ -1,6 +1,6 @@
 # YASA N-day reproduction reports
 
-This repository contains eight Python N-day reproductions performed with **YASA-Engine v0.3.3**. Each reproduction is tested twice: on the vulnerable source (the parent of the upstream fix) and on the fixed source. YASA reports at least one finding before the fix and zero findings after the fix in every case.
+This repository contains eighteen Python N-day reproductions performed with **YASA-Engine v0.3.3**. Each reproduction is tested twice: on the vulnerable source (the parent of the upstream fix) and on the fixed source. YASA reports at least one finding before the fix and zero findings after the fix in every case.
 
 | CVE | Target project | GitHub stars at test time | Tested vulnerable commit | Fixed commit | YASA findings |
 |---|---|---:|---|---|---:|
@@ -12,8 +12,18 @@ This repository contains eight Python N-day reproductions performed with **YASA-
 | [CVE-2026-78683](reports/CVE-2026-78683.md) | `nltk/nltk` | 14,791 | `8493007` | `f26b375` | 1 → 0 |
 | [CVE-2026-53998](reports/CVE-2026-53998.md) | `Arize-ai/phoenix` | 12,901 | `30ccbe6` | `e7224a6` | 1 → 0 |
 | [CVE-2026-37004](reports/CVE-2026-37004.md) | `BerriAI/litellm` | 66,466 | `3a6db70` | `d910a95` | 3 → 0 |
+| [CVE-2026-62240](reports/CVE-2026-62240.md) | `crewAIInc/crewAI` | 62,443 | `b6fbe07` | `5d4851e` | 1 → 0 |
+| [CVE-2025-29783](reports/CVE-2025-29783.md) | `vllm-project/vllm` | 99,974 | `c2bd219` | `288ca11` | 1 → 0 |
+| [CVE-2024-34359](reports/CVE-2024-34359.md) | `abetlen/llama-cpp-python` | 10,728 | `5ab40e6` | `b454f40` | 1 → 0 |
+| [CVE-2024-5751](reports/CVE-2024-5751.md) | `berriai/litellm` | 66,486 | `2b9e953` | `fcea4c2` | 1 → 0 |
+| [CVE-2024-23346](reports/CVE-2024-23346.md) | `materialsproject/pymatgen` | 2,046 | `12ab947` | `c231cbd` | 1 → 0 |
+| [CVE-2024-23730](reports/CVE-2024-23730.md) | `run-llama/llama-hub` | 3,445 | `2247b1b` | `c01416e` | 1 → 0 |
+| [CVE-2023-34540](reports/CVE-2023-34540.md) | `langchain-ai/langchain` | 151,412 | `61938a0` | `a2f191a` | 1 → 0 |
+| [CVE-2023-34541](reports/CVE-2023-34541.md) | `langchain-ai/langchain` | 151,412 | `3a78450` | `fab2445` | 2 → 0 |
+| [CVE-2022-31605](reports/CVE-2022-31605.md) | `NVIDIA/NVFlare` | 1,110 | `6416843` | `4de9782` | 1 → 0 |
+| [CVE-2017-2810](reports/CVE-2017-2810.md) | `jazzband/tablib` | 4,760 | `05bd0d1` | `69abfc3` | 1 → 0 |
 
-All eight target repositories exceeded the 1,000-star requirement in the YASA N-day scoring rules. All eight reports are N-day reproductions of disclosed CVEs.
+Every target repository across the eighteen cases exceeded the 1,000-star requirement in the YASA N-day scoring rules. All eighteen reports are N-day reproductions of disclosed CVEs.
 
 ## Environment
 
@@ -31,9 +41,11 @@ For each CVE, the report provides:
 3. A `rule_config.json` that scopes the YASA entry point and models the attacker-controlled input as a taint source.
 4. The complete YASA terminal log, SARIF output for the positive run, and the zero-result summary for the fixed run.
 
-Each report specifies the exact entry point, taint source, sink, and rule configuration used. `CVE-2026-115324` adds the Databricks Statement Execution API sink (`statement_execution.execute_statement`); the proposed rule and regression tests are in [YASA-Engine PR #495](https://github.com/antgroup/YASA-Engine/pull/495). Five newer cases define focused rules for the disclosed attack surface. All rule files, logs, snapshots, and comparisons are preserved under `evidence/`.
+Each report specifies the exact entry point, taint source, sink, and rule configuration used. `CVE-2026-115324` adds the Databricks Statement Execution API sink (`statement_execution.execute_statement`); the proposed rule and regression tests are in [YASA-Engine PR #495](https://github.com/antgroup/YASA-Engine/pull/495). The five 2026 cases and the ten reports added on 2027-01-01 define focused rules for their disclosed attack surfaces. All rule files, logs, snapshots, and comparisons are preserved under `evidence/`.
 
-The earlier three claims and the five newer claims were posted in YASA Issue #57 in [this comment](https://github.com/antgroup/YASA-Engine/issues/57#issuecomment-8223792089) and [this comment](https://github.com/antgroup/YASA-Engine/issues/57#issuecomment-8253946707), respectively. This repository is the public report archive for those claims.
+The earlier three claims, the five newer claims, and the ten reports added on 2027-01-01 were posted in YASA Issue #57 in [this comment](https://github.com/antgroup/YASA-Engine/issues/57#issuecomment-8223792089), [this comment](https://github.com/antgroup/YASA-Engine/issues/57#issuecomment-8253946707), and the January 1 claim recorded below, respectively. This repository is the public report archive for those claims.
+
+January 1 claim: pending submission.
 
 ## Verification captures
 
